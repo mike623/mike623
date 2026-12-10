@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/mike623">
-    <img src="./assets/status-ecg.svg" width="820" alt="mike623 PS1 Biohazard Status — Fine · 147d streak · 9,321 saves" />
+    <img src="./assets/status-ecg.svg" width="820" alt="mike623 PS1 Biohazard Status — Fine · 148d streak · 9,329 saves" />
   </a>
 </p>
 
@@ -11,7 +11,7 @@
     <img src="./assets/inventory.svg" width="406" alt="ITEM // Dynamic Inventory 8/8" />
   </a>
   <a href="https://github.com/mike623?tab=repositories">
-    <img src="./assets/file-map.svg" width="406" alt="FILE // 71 Public Repos & MAP // 9,321 Sector Commits" />
+    <img src="./assets/file-map.svg" width="406" alt="FILE // 71 Public Repos & MAP // 9,329 Sector Commits" />
   </a>
 </p>
 
@@ -37,13 +37,13 @@
 </p>
 
 <details>
-  <summary>📁 <strong>FILE // PUBLIC REPO ARCHIVE (71 total · last save 2026-12-09)</strong></summary>
+  <summary>📁 <strong>FILE // PUBLIC REPO ARCHIVE (71 total · last save 2026-12-10)</strong></summary>
 
 <br/>
 
 | # | File | Lang | ★ | Saved | Notes |
 | :-: | :--- | :-: | :-: | :-: | :--- |
-| `01` | [**dclt-badminton-ics**](https://github.com/mike623/dclt-badminton-ics) | `Python` | 1 | `2026-12-09` | — |
+| `01` | [**dclt-badminton-ics**](https://github.com/mike623/dclt-badminton-ics) | `Python` | 1 | `2026-12-10` | — |
 | `02` | [**daily-verse**](https://github.com/mike623/daily-verse) | `HTML` | 0 | `2026-12-09` | Daily bilingual Bible verse & reflection (EN + zh-TW) |
 | `03` | [**scottish-tartan-finder**](https://github.com/mike623/scottish-tartan-finder) | `HTML` | 0 | `2026-12-07` | Unofficial static Scottish tartan finder concept: PRD, Astro scaffold,.. |
 | `04` | [**norvane-pip**](https://github.com/mike623/norvane-pip) | `Rust` | 0 | `2026-11-24` | Cross-platform Tauri v2 Picture-in-Picture desktop wrapper for Norvane.. |
