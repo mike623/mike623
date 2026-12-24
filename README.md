@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/mike623">
-    <img src="./assets/status-ecg.svg" width="820" alt="mike623 PS1 Biohazard Status — Fine · 161d streak · 9,794 saves" />
+    <img src="./assets/status-ecg.svg" width="820" alt="mike623 PS1 Biohazard Status — Fine · 161d streak · 9,797 saves" />
   </a>
 </p>
 
@@ -11,7 +11,7 @@
     <img src="./assets/inventory.svg" width="406" alt="ITEM // Dynamic Inventory 8/8" />
   </a>
   <a href="https://github.com/mike623?tab=repositories">
-    <img src="./assets/file-map.svg" width="406" alt="FILE // 71 Public Repos & MAP // 9,794 Sector Commits" />
+    <img src="./assets/file-map.svg" width="406" alt="FILE // 71 Public Repos & MAP // 9,797 Sector Commits" />
   </a>
 </p>
 
@@ -37,7 +37,7 @@
 </p>
 
 <details>
-  <summary>📁 <strong>FILE // PUBLIC REPO ARCHIVE (71 total · last save 2026-12-23)</strong></summary>
+  <summary>📁 <strong>FILE // PUBLIC REPO ARCHIVE (71 total · last save 2026-12-24)</strong></summary>
 
 <br/>
 
