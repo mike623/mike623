@@ -43,8 +43,8 @@
 
 | # | File | Lang | ★ | Saved | Notes |
 | :-: | :--- | :-: | :-: | :-: | :--- |
-| `01` | [**dclt-badminton-ics**](https://github.com/mike623/dclt-badminton-ics) | `Python` | 1 | `2027-01-01` | — |
-| `02` | [**daily-verse**](https://github.com/mike623/daily-verse) | `HTML` | 0 | `2026-12-31` | Daily bilingual Bible verse & reflection (EN + zh-TW) |
+| `01` | [**daily-verse**](https://github.com/mike623/daily-verse) | `HTML` | 0 | `2027-01-01` | Daily bilingual Bible verse & reflection (EN + zh-TW) |
+| `02` | [**dclt-badminton-ics**](https://github.com/mike623/dclt-badminton-ics) | `Python` | 1 | `2027-01-01` | — |
 | `03` | [**scottish-tartan-finder**](https://github.com/mike623/scottish-tartan-finder) | `HTML` | 0 | `2026-12-28` | Unofficial static Scottish tartan finder concept: PRD, Astro scaffold,.. |
 | `04` | [**norvane-pip**](https://github.com/mike623/norvane-pip) | `Rust` | 0 | `2026-11-24` | Cross-platform Tauri v2 Picture-in-Picture desktop wrapper for Norvane.. |
 | `05` | [**kanagawa-orca-theme**](https://github.com/mike623/kanagawa-orca-theme) | `Python` | 0 | `2026-11-17` | Kanagawa Wave, Dragon and Lotus themes for Orca |
